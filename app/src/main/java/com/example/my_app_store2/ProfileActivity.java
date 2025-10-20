@@ -43,7 +43,7 @@ public class ProfileActivity extends AppCompatActivity {
                                 ArrayList<String> details = new ArrayList<>();
                                 details.add("שם: " + customer.getFullName());
                                 details.add("אימייל: " + customer.getPhoneNumber());
-                                details.add("שם משתשמש: " + customer.getCid());
+                                details.add("שם משתשמש: " + customer.getCid()) ;
 
                                 ArrayAdapter<String> adapter = new ArrayAdapter<>(
                                         this,
